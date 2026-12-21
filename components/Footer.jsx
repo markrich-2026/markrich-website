@@ -72,6 +72,12 @@ const Footer = () => {
               <li>
                 <Link href={"/generative-ai-training-india"} className="hover:text-[#F58A07] transition">Generative AI Training India</Link>
               </li>
+              <li>
+                <Link href={"/corporate-ai-training-mumbai"} className="hover:text-[#F58A07] transition">Corporate AI Training Mumbai</Link>
+              </li>
+              <li>
+                <Link href={"/agentic-ai-training-india"} className="hover:text-[#F58A07] transition">Agentic AI Training India</Link>
+              </li>
             </ul>
           </div>
           <div className="flex flex-col gap-3 w-full max-w-[250px] md:max-w-none">

@@ -53,6 +53,14 @@ const trainingPages = [
     page: "Generative AI Training India",
     url: "/generative-ai-training-india",
   },
+  {
+    page: "Corporate AI Training Mumbai",
+    url: "/corporate-ai-training-mumbai",
+  },
+  {
+    page: "Agentic AI Training India",
+    url: "/agentic-ai-training-india",
+  },
 ];
 
 const ChevronDown = () => (
