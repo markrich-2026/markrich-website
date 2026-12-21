@@ -1,5 +1,5 @@
 import JsonLd from "@/components/JsonLd";
-import { aiTrainingSchema } from "@/lib/schema";
+import { aiTrainingSchema, aiTrainingHowTo } from "@/lib/schema";
 import React, { useState } from "react";
 import { NextSeo, FAQPageJsonLd } from "next-seo";
 import Link from "next/link";
@@ -250,6 +250,7 @@ const AiTrainingCompanyInIndia = () => {
   return (
     <>
       <JsonLd data={aiTrainingSchema} />
+      <JsonLd data={aiTrainingHowTo} id="howto-schema" />
       <NextSeo
         title={META_TITLE}
         description={META_DESCRIPTION}
