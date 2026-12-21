@@ -1,5 +1,5 @@
 import JsonLd from "@/components/JsonLd";
-import { corporateAiTrainingSchema } from "@/lib/schema";
+import { corporateAiTrainingSchema, corporateAiTrainingHowTo } from "@/lib/schema";
 import React, { useState } from "react";
 import { NextSeo, FAQPageJsonLd } from "next-seo";
 import Link from "next/link";
@@ -9,9 +9,9 @@ import GoogleReviews from "@/components/GoogleReviews";
 import { SectionHeading } from "@/components/TrainingPage";
 
 const PAGE_URL = "https://www.markrich.in/corporate-ai-training-india/";
-const META_TITLE = "Corporate AI Training India | Markrich Solutions";
+const META_TITLE = "Corporate AI Training in India | Markrich Solutions";
 const META_DESCRIPTION =
-  "Corporate AI Training in India by Markrich Solutions. Help employees use Generative AI, prompt engineering and AI tools responsibly to boost productivity.";
+  "Equip your workforce with corporate AI training in India from Markrich Solutions to learn AI tools, explore use cases, and apply workflows, enrol today.";
 
 const benefits = [
   {
@@ -209,6 +209,7 @@ const CorporateAITrainingIndia = () => {
   return (
     <>
       <JsonLd data={corporateAiTrainingSchema} />
+      <JsonLd data={corporateAiTrainingHowTo} id="howto-schema" />
       <NextSeo
         title={META_TITLE}
         description={META_DESCRIPTION}

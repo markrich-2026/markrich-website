@@ -1,5 +1,5 @@
 import JsonLd from "@/components/JsonLd";
-import { dataAnalyticsSchema } from "@/lib/schema";
+import { dataAnalyticsSchema, dataAnalyticsHowTo } from "@/lib/schema";
 import React, { useState } from "react";
 import { NextSeo, FAQPageJsonLd } from "next-seo";
 import Link from "next/link";
@@ -132,6 +132,7 @@ const DataAnalyticsTraining = () => {
   return (
     <>
       <JsonLd data={dataAnalyticsSchema} />
+      <JsonLd data={dataAnalyticsHowTo} id="howto-schema" />
       <NextSeo
         title={META_TITLE}
         description={META_DESCRIPTION}

@@ -1,5 +1,5 @@
 import JsonLd from "@/components/JsonLd";
-import { aiFinanceTrainingSchema } from "@/lib/schema";
+import { aiFinanceTrainingSchema, aiFinanceTrainingHowTo } from "@/lib/schema";
 import React, { useState } from "react";
 import { NextSeo, FAQPageJsonLd } from "next-seo";
 import Link from "next/link";
@@ -9,9 +9,9 @@ import GoogleReviews from "@/components/GoogleReviews";
 import { LabelList, SectionHeading } from "@/components/TrainingPage";
 
 const PAGE_URL = "https://www.markrich.in/ai-training-in-finance/";
-const META_TITLE = "AI Training in Finance for Teams | Markrich Solutions";
+const META_TITLE = "Practical AI Training in Finance | Markrich Solutions";
 const META_DESCRIPTION =
-  "AI Training in Finance by Markrich Solutions. Build practical AI skills for reporting, forecasting, Excel, GST reconciliation and responsible use of data.";
+  "Explore AI training in finance from Markrich Solutions for analysis, reporting, and daily workflows while building effective AI skills, enroll now.";
 
 const whyAI = [
   ["Faster reporting and analysis", "AI-enabled workflows can help organise financial information, summarise results, and prepare initial report drafts."],
@@ -153,6 +153,7 @@ const AITrainingInFinance = () => {
   return (
     <>
       <JsonLd data={aiFinanceTrainingSchema} />
+      <JsonLd data={aiFinanceTrainingHowTo} id="howto-schema" />
       <NextSeo
         title={META_TITLE}
         description={META_DESCRIPTION}

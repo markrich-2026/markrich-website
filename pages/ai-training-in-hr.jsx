@@ -9,7 +9,7 @@ import GoogleReviews from "@/components/GoogleReviews";
 import { LabelList, SectionHeading } from "@/components/TrainingPage";
 
 const PAGE_URL = "https://www.markrich.in/ai-training-in-hr/";
-const META_TITLE = "AI Training in HR Teams | Markrich Solutions";
+const META_TITLE = "Practical AI Training in HR Teams | Markrich Solutions";
 const META_DESCRIPTION =
   "Discover AI training in HR from Markrich Solutions, focused on recruitment, employee support, responsible HR workflows, and train your team with us.";
 const CTA_TEXT = "Enquire About AI Training HR";
