@@ -93,7 +93,7 @@ const GenerativeAITrainingBlog = () => (
         title: post.metaTitle,
         description: post.description,
         siteName: "Markrichsolutions",
-        article: { publishedTime: post.date },
+        article: { publishedTime: post.publishedAt },
         images: [
           {
             url: `https://www.markrich.in${post.image}`,
