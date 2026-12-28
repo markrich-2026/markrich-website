@@ -32,6 +32,11 @@ const nextConfig = {
         destination: "/ai-training-company-india/",
         permanent: true,
       },
+      {
+        source: "/blog/generative-ai-training-india",
+        destination: "/blog/ai-training-modern-workplace/",
+        permanent: true,
+      },
     ];
   },
 };

@@ -6,7 +6,7 @@ import { BlogFaqs, BlogHeading, BlogList } from "@/components/BlogArticle";
 import { getBlogPost } from "@/lib/blogs";
 import { blogPostSchema } from "@/lib/schema";
 
-const post = getBlogPost("generative-ai-training-india");
+const post = getBlogPost("ai-training-modern-workplace");
 const PAGE_URL = `https://www.markrich.in/blog/${post.slug}/`;
 const linkClass = "font-medium text-[#ED3630] underline underline-offset-2";
 
