@@ -37,6 +37,9 @@ const Footer = () => {
               <li>
                 <Link href={"/about-us"} className="hover:text-[#F58A07] transition">About us</Link>
               </li>
+              <li>
+                <Link href={"/blog"} className="hover:text-[#F58A07] transition">Blog</Link>
+              </li>
               {/* 
               <li>Terms and conditions</li>
               <li>Privacy policy</li> */}

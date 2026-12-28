@@ -117,6 +117,10 @@ const NavBar = () => {
       url: "/success-stories",
     },
     {
+      page: "Blog",
+      url: "/blog",
+    },
+    {
       page: "Verify Certificate",
       url: "/verify-certificate",
     },
@@ -152,7 +156,7 @@ const NavBar = () => {
                 className={navitem.children ? "relative group" : ""}
               >
                 <Link
-                  className="text-violet11 hover:text-[#F58A07] transition duration-500 focus:text-[#F58A07] flex items-center gap-1 select-none whitespace-nowrap rounded-[4px] px-3 xl:px-2 text-[15px] font-medium leading-none no-underline outline-none group-hover:text-[#F58A07]"
+                  className="text-violet11 hover:text-[#F58A07] transition duration-500 focus:text-[#F58A07] flex items-center gap-1 select-none whitespace-nowrap rounded-[4px] px-3 xl:px-1.5 text-[15px] xl:text-sm font-medium leading-none no-underline outline-none group-hover:text-[#F58A07]"
                   href={navitem.url}
                 >
                   {navitem.page}
